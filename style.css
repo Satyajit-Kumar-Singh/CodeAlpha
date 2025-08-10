@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #c8cdd2;
+ }
+.container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    
+}
+
+.box {
+    height: 100%;
+    margin: auto;
+    padding: 2rem 6rem;
+    border: 2px solid gray;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #7a6d43;
+   border-radius: 41% 16% 0% 15% / 0% 17% 28% 17% 
+}
+
+.box .header {
+    font-size: 1.5rem;
+    padding: 1rem;
+    border-radius: 4px 4px 0 0;
+    text-align: center;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.input-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Input and Button */
+.input-group input {
+    padding: 1rem;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border: 1px solid gray;
+    width: 60%;
+    font-size: 1rem;
+    color: rgb(9, 33, 172);
+}
+
+.b {
+    padding: 1.1rem 2rem;
+    border-top-right-radius: 8px;;
+    border-bottom-right-radius: 8px;
+    border: none;
+    font-size: 0.9rem;
+    background-color: #c8cdd2;
+    color: white;
+    cursor: pointer;
+}
+
+.b:hover {
+    background-color: green;
+    transition: 0.1s ease-in;
+    color: white;
+    font-size: 1rem;
+}
+
+/* Complete Button */
+.completeBtn {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: #28a745;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px 12px;
+    border-radius: 4px;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+    margin-top: 1rem;
+}
+
+.completeBtn:hover {
+    transform: scale(1.05);
+    background-color: #218838;
+}
+
+/* Completed Task */
+.completed p {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Task List */
+#todoList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    margin-top: 20px;
+    width: 200px;
+    
+    color: #fff;
+   display: flex;
+   flex-direction: column;
+   flex-wrap: wrap;
+   width: 100%;
+   
+}
+#todoList li {
+    border: 1px solid #fff;
+    border-bottom-left-radius: 30px;
+   border-top-right-radius: 30px;
+   margin-top: 1rem;
+   background-color: #065084;
+}
+
+
+
+/* Button styles inside task */
+.btn {
+    padding: 8px 12px;
+    align-items: center;
+    border-radius: 4px;
+    margin-left: 10px;
+    display: inline-block;
+    font-size: 0.9rem;
+}
+
+/* Hide Edit and Remove  */
+.editBtn,
+.deleteBtn {
+    display: none;
+    background-color: #ffc107;
+    color: white;
+    border: none;
+}
+
+.deleteBtn {
+    background-color: #dc3545;
+}
+
+/* action when click on text action section*/
+.show-actions .editBtn,
+.show-actions .deleteBtn {
+    display: inline-block;
+}
+
+/* Text pointer */
+.list-group-item p {
+    margin: 0;
+    flex: 1;
+    cursor: pointer;
+    flex-wrap: wrap;
+}
